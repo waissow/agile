@@ -1,18 +1,290 @@
-# Ágile
+<p align="center">
+  <img src="imagens/logo-agile.png" alt="Ágile" width="320">
+</p>
 
-Sistema de agendamento + CRM para lojas de carros e motos.
+<h1 align="center">Ágile — agendamento + CRM para lojas de veículos</h1>
 
-O cliente vê o veículo no Instagram, abre o link da loja e agenda a visita
-ou test ride direto com um vendedor, num horário livre — sem lotar a loja
-e com o vendedor já preparado.
+<p align="center">
+  <strong>O cliente vê o carro no Instagram, abre o link da loja e agenda a visita
+  direto com um vendedor, num horário livre.</strong><br>
+  Sem lotar a loja. Com o vendedor já preparado.
+</p>
 
-- Vitrine própria da loja (white-label) com catálogo e vendedores
-- Agendamento por vendedor, dia e horário livre, com confirmação no WhatsApp
-- Avaliação de veículo na troca
-- Painel CRM: agenda, clientes, produtos/estoque e métricas
-- Login com Google/Facebook e assinatura online
-- 7 dias grátis, sem cartão — depois R$ 159/mês, sem fidelidade
+<p align="center">
+  <a href="https://nexcrm.cloud"><img src="https://img.shields.io/badge/site-nexcrm.cloud-0b5fff?style=for-the-badge" alt="Site no ar"></a>
+  <a href="https://nexcrm.cloud/assinar"><img src="https://img.shields.io/badge/testar-7_dias_gr%C3%A1tis-16a34a?style=for-the-badge" alt="7 dias grátis"></a>
+  <a href="https://www.instagram.com/lucrecomagile.oficial/"><img src="https://img.shields.io/badge/Instagram-%40lucrecomagile.oficial-e1306c?style=for-the-badge" alt="Instagram"></a>
+</p>
 
-**Site:** https://nexcrm.cloud · **Instagram:** @lucrecomagile.oficial
+<p align="center">
+  <img src="imagens/home-hero.jpg" alt="Ágile — página inicial" width="860">
+</p>
 
-> Repositório de apresentação. O código-fonte completo é privado.
+> **Este repositório é a vitrine pública do projeto.** O código-fonte completo
+> é privado. Aqui você encontra a apresentação, as telas reais do sistema no ar
+> e a arquitetura em alto nível — sem código funcional, sem configurações e
+> sem nenhum segredo.
+
+---
+
+## O problema
+
+Loja de carros e motos vende pelo Instagram e pelo WhatsApp, mas o atendimento
+é uma bagunça organizada na base da conversa solta:
+
+- O cliente chama no direct, demora pra responder e esfria.
+- Todo mundo aparece no mesmo horário, a loja lota e ninguém é bem atendido.
+- O vendedor não sabe quem vem, pra ver qual carro, nem a que horas.
+- O estoque vive em planilha, foto no celular e anúncio esquecido.
+- Não existe um link único e profissional da loja pra colocar na bio.
+
+## A solução
+
+A **Ágile** é um sistema white-label de **agendamento + CRM** feito só para
+lojas de veículos. Cada loja ganha a sua própria vitrine online, com o nome,
+a logo e as cores dela, e um painel completo pra gerenciar tudo:
+
+1. O cliente encontra o veículo (Instagram, link da bio, busca).
+2. Abre a página da loja ou do veículo e escolhe **vendedor, dia e horário livre**.
+3. Agenda em segundos e confirma pelo **WhatsApp**.
+4. O vendedor chega no horário sabendo quem é o cliente e qual carro ele quer ver.
+5. O dono acompanha agenda, clientes, estoque e métricas num painel só.
+
+**Modelo comercial:** 7 dias grátis, sem cartão. Depois **R$ 159/mês, sem
+fidelidade**, cobrado via Asaas (Pix, boleto ou cartão).
+
+---
+
+## O sistema no ar
+
+### Dashboard da loja — tema claro e escuro
+
+Banner vivo com carro animado (rodas girando em sincronia com a pista),
+cards de dados reais, link da loja já encurtado automaticamente e tema
+claro/escuro com um toque.
+
+![Dashboard Ágile — tema claro](imagens/dashboard-claro.jpg)
+
+![Dashboard Ágile — tema escuro](imagens/dashboard-escuro.jpg)
+
+### Painel completo
+
+Menu organizado em submenus expansíveis (com recolher para ícones no desktop),
+topbar com perfil da loja, modais simples de perfil/logo/fatura e barra
+inferior de 6 alvos no mobile — pensado como app.
+
+![Painel Ágile](imagens/painel.jpg)
+
+### Para cada pessoa da loja
+
+| Cliente | Vendedor | Dono da loja |
+|---|---|---|
+| ![Cliente](imagens/loja-cliente.jpg) | ![Vendedor](imagens/vendedor.jpg) | ![Dono](imagens/dono-loja.jpg) |
+| Vitrine, catálogo e agendamento no celular | Agenda do dia e clientes preparados | Estoque, equipe, métricas e assinatura |
+
+### Vitrine e agenda
+
+![Vitrine da loja](imagens/vitrine-loja.jpg)
+
+![Agenda de atendimentos](imagens/agenda.jpg)
+
+---
+
+## Funcionalidades
+
+### Loja pública (white-label)
+- Página própria da loja com logo, nome e cor da loja — discreto "powered by Ágile"
+- Catálogo de veículos com busca, filtros e paginação
+- Página do veículo: galeria, ficha técnica, simulador de financiamento,
+  compartilhamento, WhatsApp e veículos semelhantes
+- Marketplace multi-loja (`/explorar`) com busca entre todas as lojas ativas
+- Avaliação do veículo do cliente na troca (lead direto no painel)
+- Agendamento por vendedor/dia/horário com trava anti-dupla-reserva
+
+### Painel da loja
+- **Dashboard** com KPIs reais, próximos atendimentos e gráfico de 7 dias
+- **CRM profissional**: Clientes (derivados de agendamentos e avaliações reais)
+  e Produtos (estoque real da loja), sempre isolados por loja
+- **Agenda** completa por vendedor, com horários e dias de atendimento
+- **Vendedores** com avatar padrão, horários próprios e link individual
+- **Minha loja**: editor da vitrine (nome, logo, cor, WhatsApp, cidade)
+- **Encurtador próprio**: links curtos no domínio da plataforma
+  (`i.nexcrm.cloud/<código>`) para loja, veículo, vendedor e links livres
+- **Assistir canais (TV)**: player HLS interno para lista M3U de canais abertos
+  do próprio lojista, com busca e grupos
+- **Assinatura**: trial, fatura e status da cobrança no próprio painel
+- Tema claro/escuro, menu recolhível e experiência mobile de app (PWA instalável)
+
+### Plataforma (admin Ágile)
+- Master com lojas, MRR, trial e status de pagamento
+- Integrações: Asaas, login social, analytics — segredos criptografados,
+  nunca exibidos inteiros
+- Analytics interno agregado (sem IP, sem cookie de rastreio)
+- Backup do banco pelo painel (só plataforma, com CSRF e rate limit)
+- Limpeza de cache e ferramentas de operação
+
+### Conta e cobrança
+- Cadastro com verificação de e-mail por código (hash, expiração, tentativas limitadas)
+- **Login com Google e Facebook** (OAuth 2.0 de verdade: PKCE, nonce,
+  validação de assinatura do `id_token`, `debug_token` + `appsecret_proof`)
+- Trial de 7 dias que só começa após a confirmação da conta
+- Assinatura via **Asaas**: Pix, boleto ou cartão, webhook idempotente,
+  pausa automática da vitrine em caso de inadimplência (dados preservados)
+
+---
+
+## Arquitetura
+
+Stack enxuta, feita pra rodar rápido até em hospedagem compartilhada —
+sem framework pesado, sem build obrigatório, sem dependência desnecessária.
+
+| Camada | Tecnologia |
+|---|---|
+| Backend | **PHP** puro (procedural organizado por módulos), PDO com prepared statements |
+| Banco | **MySQL/MariaDB** (InnoDB, utf8mb4), transações onde importa |
+| Frontend | **HTML/CSS/JS** próprios, fonte Inter self-hosted, GSAP só na home |
+| Imagens | **WebP** com variantes responsivas, lazy loading fora do LCP |
+| PWA | Manifest + service worker (nunca cacheia admin/POST/API) |
+| Pagamentos | **Asaas** (assinatura + webhook assinado) |
+| Login social | **Google** e **Facebook** OAuth 2.0 server-side, sem SDK |
+| E-mail | SMTP autenticado próprio, SPF/DKIM/DMARC |
+| Vídeo/TV | HLS (hls.js) direto do navegador pra fonte, sem proxy |
+| SEO | Sitemap dinâmico, robots, Open Graph, JSON-LD, Search Console |
+| Analytics | Contador interno agregado + GA4 opcional com consentimento |
+
+### Estrutura conceitual
+
+```
+/
+├── index.php            # home institucional
+├── explorar.php         # marketplace multi-loja
+├── loja.php             # vitrine white-label da loja
+├── veiculo.php          # página do veículo
+├── agendar.php          # agendamento cliente → vendedor
+├── avaliar.php          # avaliação de troca
+├── assinar.php          # cadastro + trial
+├── auth.php             # login social (Google/Facebook)
+├── admin/               # painel: dashboard, agenda, CRM, TV,
+│                        # encurtador, master, integrações, backup
+├── api/                 # horários e eventos (JSON)
+├── i/                   # resolvedor de links curtos
+├── includes/            # módulos: db, segurança, e-mail, Asaas,
+│                        # social, SEO, analytics, encurtador, TV
+└── assets/              # CSS/JS/WebP versionados (?v=N)
+```
+
+> Estrutura ilustrativa da organização do projeto. O código-fonte em si
+> não é publicado neste repositório.
+
+### Decisões de engenharia que importam
+
+- **Anti-dupla-reserva de verdade**: agendamento dentro de transação com
+  `SELECT ... FOR UPDATE` — dois clientes não pegam o mesmo horário.
+- **Isolamento multi-loja**: toda consulta do painel é escopada pela loja
+  logada; auditoria de IDOR feita rota a rota.
+- **Segredos fora do código**: chaves de API e secrets OAuth ficam
+  criptografados (AES-256-GCM) fora do alcance web, exibidos só pelos
+  últimos 4 caracteres.
+- **Formulários públicos sem depender de cookie de sessão**: token HMAC
+  com segredo do servidor (funciona até no webview do Instagram), honeypot
+  e rate limit que só conta criações reais.
+- **Performance em hospedagem grátis**: assets versionados imutáveis,
+  compressão, CSS minificado no pacote, JS com `defer`, imagens no tamanho
+  certo e zero cache de conteúdo logado.
+- **Deploy disciplinado**: build e teste fora da produção, pacote fechado,
+  upload, extração e verificação pública — config e uploads de produção
+  nunca são sobrescritos.
+
+---
+
+## Segurança
+
+Auditoria completa do sistema (0 críticos encontrados) e hardening aplicado:
+
+- Headers de segurança e **CSP por rota** (admin/auth/API sem CDN;
+  API/webhook com `default-src 'none'`)
+- Sessão `HttpOnly`/`SameSite`/`Secure`, timeout de inatividade, regeneração
+  no login, logout só via POST + CSRF
+- **CSRF em todos os POST** do painel, com checagem de Origin/Referer
+- Prepared statements em tudo, escape consistente na saída (XSS)
+- Rate limit em login, cadastro, login social, API e webhook
+  (com anti-spraying de senha)
+- Upload de logo validado por MIME real, tamanho limitado, nome aleatório,
+  sem execução de PHP na pasta de uploads, sem SVG
+- Webhook de pagamento fail-closed: token com `hash_equals`, allowlist,
+  limite de tamanho e idempotência por evento
+- Encurtador sem open redirect, sem host privado/loop, códigos aleatórios
+- Importação de lista TV com anti-SSRF (IP fixado, anti-rebinding)
+- Erros personalizados (400–503) sem vazar detalhe interno
+- HTTPS sempre, HSTS, arquivos sensíveis bloqueados no servidor web
+- **LGPD**: páginas de privacidade, termos e cookies; banner de
+  consentimento antes de qualquer medição externa; analytics interno
+  sem dado pessoal
+
+## SEO e analytics
+
+- Title/description únicos por página pública, canonical limpa,
+  Open Graph/Twitter completos, `hreflang` pt-BR
+- **JSON-LD**: Organization, SoftwareApplication, FAQ, AutoDealer (loja)
+  e Car/Motorcycle (veículo) — só com dados reais, sem avaliação inventada
+- `sitemap.xml` dinâmico (lojas ativas + veículos disponíveis) e
+  `robots.txt` bloqueando admin/auth/API/webhook
+- Google Search Console verificado, sitemap enviado e processado
+- Analytics interno diário agregado + **GA4 opcional** (só carrega com
+  ID configurado **e** consentimento do visitante)
+
+---
+
+## Como rodar (alto nível)
+
+O sistema roda em qualquer hospedagem **PHP + MySQL** comum:
+
+1. Subir os arquivos para o diretório público do domínio.
+2. Criar o banco MySQL e o usuário dedicado.
+3. Preencher a configuração local (banco, domínio, e-mail) — nunca versionada.
+4. Apontar o subdomínio de links curtos para a pasta do resolvedor.
+5. Configurar SMTP autenticado (SPF/DKIM/DMARC) para os e-mails do sistema.
+6. No painel de integrações: chave do Asaas, credenciais Google/Facebook
+   e, se quiser, GA4/Search Console.
+
+Sem Composer, sem Node, sem build: o pacote publicado já vai pronto.
+
+---
+
+## Roadmap honesto
+
+- [x] Vitrine white-label + catálogo + agendamento anti-dupla-reserva
+- [x] Painel completo: dashboard, agenda, CRM, vendedores, encurtador
+- [x] Trial de 7 dias + assinatura Asaas + webhook idempotente
+- [x] Login com Google (publicado) e Facebook (em configuração)
+- [x] SEO técnico, Search Console, analytics interno e GA4 opcional
+- [x] Auditoria de segurança + hardening + backup pelo painel
+- [x] Player de TV (HLS) para lista de canais abertos do lojista
+- [ ] Cloudflare (CDN) na frente da hospedagem
+- [ ] 2FA (TOTP) para a conta da plataforma
+- [ ] Migração para VPS quando a base de lojas pedir
+- [ ] App nas lojas (Google Play) — horizonte 2027
+- [ ] Domínio próprio definitivo da marca Ágile
+
+## Status
+
+Sistema **no ar e em evolução contínua**, construído em ciclos curtos de
+versão com teste antes de cada publicação. A Ágile é uma empresa nova,
+buscando as primeiras lojas parceiras — sem número inventado, sem cliente
+fictício: o que você vê aqui é o sistema real funcionando.
+
+---
+
+## Experimentar
+
+- **Site:** https://nexcrm.cloud
+- **Testar 7 dias grátis:** https://nexcrm.cloud/assinar
+- **Explorar lojas:** https://nexcrm.cloud/explorar
+- **Instagram:** [@lucrecomagile.oficial](https://www.instagram.com/lucrecomagile.oficial/)
+- **Contato:** dantoswallysson@gmail.com
+
+<p align="center">
+  <img src="imagens/banner-dashboard.jpg" alt="Ágile — sua loja no painel, seu cliente no celular" width="860">
+</p>
+
+<p align="center"><em>Sua loja no painel. Seu cliente no celular.</em></p>
