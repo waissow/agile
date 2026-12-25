@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="imagens/logo-agile.png" alt="Ágile" width="320">
+  <img src="prints/logo-agile.png" alt="Ágile" width="320">
 </p>
 
 <h1 align="center">Ágile — agendamento + CRM para lojas de veículos</h1>
@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <img src="imagens/home-hero.jpg" alt="Ágile — página inicial" width="860">
+  <img src="prints/01-home.jpg" alt="Ágile — home: venda seu veículo com horário marcado" width="860">
 </p>
 
 > **Este repositório é a vitrine pública do projeto.** O código-fonte completo
@@ -55,38 +55,82 @@ fidelidade**, cobrado via Asaas (Pix, boleto ou cartão).
 
 ---
 
-## O sistema no ar
+## O sistema no ar — prints reais, na ordem de uso
 
-### Dashboard da loja — tema claro e escuro
+> Telas capturadas do sistema publicado em [nexcrm.cloud](https://nexcrm.cloud),
+> do primeiro contato do cliente até a gestão da loja.
 
-Banner vivo com carro animado (rodas girando em sincronia com a pista),
-cards de dados reais, link da loja já encurtado automaticamente e tema
-claro/escuro com um toque.
+### 1. Home — a promessa em uma tela
 
-![Dashboard Ágile — tema claro](imagens/dashboard-claro.jpg)
+O lojista entende em segundos: o cliente sai do Instagram, escolhe o carro
+e agenda a visita com horário marcado — sem sumir no WhatsApp, sem loja lotada.
 
-![Dashboard Ágile — tema escuro](imagens/dashboard-escuro.jpg)
+![Home da Ágile](prints/01-home.jpg)
 
-### Painel completo
+*Home: proposta, chamada para testar 7 dias grátis e o painel ao lado do celular do cliente.*
 
-Menu organizado em submenus expansíveis (com recolher para ícones no desktop),
-topbar com perfil da loja, modais simples de perfil/logo/fatura e barra
-inferior de 6 alvos no mobile — pensado como app.
+### 2. Painel completo — sua loja no painel, seu cliente no celular
 
-![Painel Ágile](imagens/painel.jpg)
+A seção que resume o produto: a loja acompanha agenda, leads e estoque no
+computador; o cliente marca a visita em segundos pelo link da bio.
 
-### Para cada pessoa da loja
+![Seção painel completo](prints/02-painel.jpg)
 
-| Cliente | Vendedor | Dono da loja |
-|---|---|---|
-| ![Cliente](imagens/loja-cliente.jpg) | ![Vendedor](imagens/vendedor.jpg) | ![Dono](imagens/dono-loja.jpg) |
-| Vitrine, catálogo e agendamento no celular | Agenda do dia e clientes preparados | Estoque, equipe, métricas e assinatura |
+*Painel completo: agendamento confirmado, veículo, vendedor preparado e link curto da loja numa composição só.*
 
-### Vitrine e agenda
+### 3. Explorar — o cliente encontra o veículo
 
-![Vitrine da loja](imagens/vitrine-loja.jpg)
+Marketplace multi-loja com busca e filtros (modelo, tipo, loja, preço, ano):
+o cliente compara, simula a parcela e já agenda com horário garantido.
 
-![Agenda de atendimentos](imagens/agenda.jpg)
+![Explorar veículos](prints/03-explorar.jpg)
+
+*Explorar: busca entre todas as lojas ativas da plataforma.*
+
+### 4. Página da loja — a vitrine white-label
+
+Cada loja tem sua página com nome, endereço e ações diretas: WhatsApp da
+loja, avaliação do usado na troca, link curto e compartilhamento.
+
+![Página da loja](prints/04-loja.jpg)
+
+*Vitrine da loja: identidade própria, contato e avaliação do usado sem sair da página.*
+
+### 5. Página do veículo — preço claro, decisão fácil
+
+Foto grande, preço e simulação de parcela logo de cara, com os botões de
+agendar visita/test ride e chamar no WhatsApp.
+
+![Página do veículo](prints/05-veiculo.jpg)
+
+*Veículo: foto, preço, parcela simulada e agendamento direto com o vendedor.*
+
+### 6. Assinar — cadastro em minutos, 7 dias grátis
+
+O lojista cria a conta sem cartão (inclusive com login Google), testa tudo
+por 7 dias e só depois assina: R$ 159/mês, sem fidelidade.
+
+![Página de assinatura](prints/06-assinar.jpg)
+
+*Assinar: trial sem cartão, pagamento via Asaas e cancelamento sem multa.*
+
+### 7. Dashboard — o dia da loja numa tela
+
+Ao entrar, o dono vê a agenda de hoje, os atendimentos e o banner vivo do
+sistema, com navegação de app no celular e assistente integrado.
+
+![Dashboard da loja](prints/07-dashboard.jpg)
+
+*Dashboard: agenda do dia, atendimentos e atalhos — pensado como app, tema claro/escuro.*
+
+### 8. CRM profissional — clientes e produtos sem planilha
+
+Quem já chamou a loja e o que ela tem pra vender, num lugar só: busca por
+cliente, WhatsApp ou veículo de interesse, com ficha e contato direto.
+
+![CRM profissional](prints/08-crm.jpg)
+
+*CRM: clientes derivados de agendamentos e avaliações reais, isolados por loja.*
 
 ---
 
@@ -282,9 +326,5 @@ fictício: o que você vê aqui é o sistema real funcionando.
 - **Explorar lojas:** https://nexcrm.cloud/explorar
 - **Instagram:** [@lucrecomagile.oficial](https://www.instagram.com/lucrecomagile.oficial/)
 - **Contato:** dantoswallysson@gmail.com
-
-<p align="center">
-  <img src="imagens/banner-dashboard.jpg" alt="Ágile — sua loja no painel, seu cliente no celular" width="860">
-</p>
 
 <p align="center"><em>Sua loja no painel. Seu cliente no celular.</em></p>
