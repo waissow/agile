@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="prints/logo-agile.png" alt="Ágile" width="320">
+  <img src="prints/logo-agile.png" alt="Ágile by Web Wild" width="320">
 </p>
 
-<h1 align="center">Ágile — agendamento + CRM para lojas de veículos</h1>
+<h1 align="center">Ágile by Web Wild — agendamento + CRM para lojas de veículos</h1>
 
 <p align="center">
-  <strong>O cliente vê o carro no Instagram, abre o link da loja e agenda a visita
+  <strong>Um produto da Web Wild — webwild.com.br</strong><br><strong>O cliente vê o carro no Instagram, abre o link da loja e agenda a visita
   direto com um vendedor, num horário livre.</strong><br>
   Sem lotar a loja. Com o vendedor já preparado.
 </p>
@@ -13,11 +13,11 @@
 <p align="center">
   <a href="https://nexcrm.cloud"><img src="https://img.shields.io/badge/site-nexcrm.cloud-0b5fff?style=for-the-badge" alt="Site no ar"></a>
   <a href="https://nexcrm.cloud/assinar"><img src="https://img.shields.io/badge/testar-7_dias_gr%C3%A1tis-16a34a?style=for-the-badge" alt="7 dias grátis"></a>
-  <a href="https://www.instagram.com/lucrecomagile.oficial/"><img src="https://img.shields.io/badge/Instagram-%40lucrecomagile.oficial-e1306c?style=for-the-badge" alt="Instagram"></a>
+  <a href="https://www.instagram.com/webwild.com.br/"><img src="https://img.shields.io/badge/Instagram-%40webwild.com.br-e1306c?style=for-the-badge" alt="Instagram"></a>
 </p>
 
 <p align="center">
-  <img src="prints/01-home.jpg" alt="Ágile — home: venda seu veículo com horário marcado" width="860">
+  <img src="prints/01-home.jpg" alt="Ágile by Web Wild — home: venda seu veículo com horário marcado" width="860">
 </p>
 
 > **Este repositório é a vitrine pública do projeto.** O código-fonte completo
@@ -40,7 +40,7 @@ Loja de carros e motos vende pelo Instagram e pelo WhatsApp, mas o atendimento
 
 ## A solução
 
-A **Ágile** é um sistema white-label de **agendamento + CRM** feito só para
+A **Ágile by Web Wild** é um sistema white-label de **agendamento + CRM** feito só para
 lojas de veículos. Cada loja ganha a sua própria vitrine online, com o nome,
 a logo e as cores dela, e um painel completo pra gerenciar tudo:
 
@@ -65,7 +65,7 @@ fidelidade**, cobrado via Asaas (Pix, boleto ou cartão).
 O lojista entende em segundos: o cliente sai do Instagram, escolhe o carro
 e agenda a visita com horário marcado — sem sumir no WhatsApp, sem loja lotada.
 
-![Home da Ágile](prints/01-home.jpg)
+![Home da Ágile by Web Wild](prints/01-home.jpg)
 
 *Home: proposta, chamada para testar 7 dias grátis e o painel ao lado do celular do cliente.*
 
@@ -137,7 +137,7 @@ cliente, WhatsApp ou veículo de interesse, com ficha e contato direto.
 ## Funcionalidades
 
 ### Loja pública (white-label)
-- Página própria da loja com logo, nome e cor da loja — discreto "powered by Ágile"
+- Página própria da loja com logo, nome e cor da loja — discreto "powered by Ágile by Web Wild"
 - Catálogo de veículos com busca, filtros e paginação
 - Página do veículo: galeria, ficha técnica, simulador de financiamento,
   compartilhamento, WhatsApp e veículos semelhantes
@@ -159,7 +159,7 @@ cliente, WhatsApp ou veículo de interesse, com ficha e contato direto.
 - **Assinatura**: trial, fatura e status da cobrança no próprio painel
 - Tema claro/escuro, menu recolhível e experiência mobile de app (PWA instalável)
 
-### Plataforma (admin Ágile)
+### Plataforma (admin Ágile by Web Wild)
 - Master com lojas, MRR, trial e status de pagamento
 - Integrações: Asaas, login social, analytics — segredos criptografados,
   nunca exibidos inteiros
@@ -308,12 +308,12 @@ Sem Composer, sem Node, sem build: o pacote publicado já vai pronto.
 - [ ] 2FA (TOTP) para a conta da plataforma
 - [ ] Migração para VPS quando a base de lojas pedir
 - [ ] App nas lojas (Google Play) — horizonte 2027
-- [ ] Domínio próprio definitivo da marca Ágile
+- [ ] Domínio próprio definitivo da marca Ágile by Web Wild
 
 ## Status
 
 Sistema **no ar e em evolução contínua**, construído em ciclos curtos de
-versão com teste antes de cada publicação. A Ágile é uma empresa nova,
+versão com teste antes de cada publicação. A Ágile by Web Wild é uma empresa nova,
 buscando as primeiras lojas parceiras — sem número inventado, sem cliente
 fictício: o que você vê aqui é o sistema real funcionando.
 
@@ -324,7 +324,7 @@ fictício: o que você vê aqui é o sistema real funcionando.
 - **Site:** https://nexcrm.cloud
 - **Testar 7 dias grátis:** https://nexcrm.cloud/assinar
 - **Explorar lojas:** https://nexcrm.cloud/explorar
-- **Instagram:** [@lucrecomagile.oficial](https://www.instagram.com/lucrecomagile.oficial/)
+- **Instagram:** [@webwild.com.br](https://www.instagram.com/webwild.com.br/)
 - **Contato:** dantoswallysson@gmail.com
 
 <p align="center"><em>Sua loja no painel. Seu cliente no celular.</em></p>
