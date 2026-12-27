@@ -328,3 +328,20 @@ fictício: o que você vê aqui é o sistema real funcionando.
 - **Contato:** dantoswallysson@gmail.com
 
 <p align="center"><em>Sua loja no painel. Seu cliente no celular.</em></p>
+
+
+---
+
+## A união: Web Wild + Ágile + W3D
+
+A Ágile é a peça que **opera** dentro do ecossistema da Web Wild:
+
+| Produto | Papel | Onde vive |
+|---|---|---|
+| **Web Wild** | **Cria** — sites e sistemas para negócios locais | [webwild.com.br](https://webwild.com.br) · [github.com/waissow/webwild](https://github.com/waissow/webwild) |
+| **Ágile by Web Wild** | **Opera** — agendamento + CRM para lojas de veículos | [nexcrm.cloud](https://nexcrm.cloud) · este repositório |
+| **W3D by Web Wild** | **Pensa junto** — a IA própria da Web Wild (beta) | [github.com/waissow/w3d](https://github.com/waissow/w3d) |
+
+O cliente descobre a loja pelo site da **Web Wild**, agenda e é atendido pela **Ágile**, e o dono decide melhor com a **W3D** — texto do anúncio, mensagem no WhatsApp, resposta pra objeção e ideia da próxima campanha.
+
+**Web Wild cria. Ágile opera. W3D pensa junto.**
