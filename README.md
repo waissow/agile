@@ -11,9 +11,9 @@
 </p>
 
 <p align="center">
-  <a href="https://nexcrm.cloud"><img src="https://img.shields.io/badge/site-nexcrm.cloud-7c3aed?style=for-the-badge&labelColor=0d0d13" alt="Site no ar"></a>
-  <a href="https://nexcrm.cloud/assinar"><img src="https://img.shields.io/badge/testar-7_dias_gr%C3%A1tis-f59e0b?style=for-the-badge&labelColor=0d0d13" alt="7 dias grátis"></a>
-  <a href="https://www.instagram.com/webwild.com.br/"><img src="https://img.shields.io/badge/Instagram-%40webwild.com.br-a855f7?style=for-the-badge&labelColor=0d0d13" alt="Instagram"></a>
+  <a href="https://nexcrm.cloud"><img src="https://img.shields.io/badge/site-nexcrm.cloud-ffffff?style=for-the-badge&labelColor=0b0b0c" alt="Site no ar"></a>
+  <a href="https://nexcrm.cloud/assinar"><img src="https://img.shields.io/badge/testar-7_dias_gr%C3%A1tis-ffffff?style=for-the-badge&labelColor=0b0b0c" alt="7 dias grátis"></a>
+  <a href="https://www.instagram.com/webwild.com.br/"><img src="https://img.shields.io/badge/Instagram-%40webwild.com.br-e4e4e7?style=for-the-badge&labelColor=0b0b0c" alt="Instagram"></a>
 </p>
 
 <p align="center">
