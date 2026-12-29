@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="prints/logo-agile.png" alt="Ágile" width="320">
-</p>
+<p align="center"><img src="banner-agile.png" alt="Ágile by Web Wild — agendamento + CRM para lojas" width="100%"></p>
 
 <h1 align="center">Ágile by Web Wild — agendamento + CRM para lojas de veículos</h1>
 
@@ -13,13 +11,13 @@
 </p>
 
 <p align="center">
-  <a href="https://nexcrm.cloud"><img src="https://img.shields.io/badge/site-nexcrm.cloud-0b5fff?style=for-the-badge" alt="Site no ar"></a>
-  <a href="https://nexcrm.cloud/assinar"><img src="https://img.shields.io/badge/testar-7_dias_gr%C3%A1tis-16a34a?style=for-the-badge" alt="7 dias grátis"></a>
-  <a href="https://www.instagram.com/webwild.com.br/"><img src="https://img.shields.io/badge/Instagram-%40webwild.com.br-e1306c?style=for-the-badge" alt="Instagram"></a>
+  <a href="https://nexcrm.cloud"><img src="https://img.shields.io/badge/site-nexcrm.cloud-7c3aed?style=for-the-badge&labelColor=0d0d13" alt="Site no ar"></a>
+  <a href="https://nexcrm.cloud/assinar"><img src="https://img.shields.io/badge/testar-7_dias_gr%C3%A1tis-f59e0b?style=for-the-badge&labelColor=0d0d13" alt="7 dias grátis"></a>
+  <a href="https://www.instagram.com/webwild.com.br/"><img src="https://img.shields.io/badge/Instagram-%40webwild.com.br-a855f7?style=for-the-badge&labelColor=0d0d13" alt="Instagram"></a>
 </p>
 
 <p align="center">
-  <img src="prints/01-home.png" alt="Ágile — home: venda seu veículo com horário marcado" width="860">
+  <img src="prints/01-home.jpg" alt="Ágile — home: venda seu veículo com horário marcado" width="860">
 </p>
 
 > **Este repositório é a vitrine pública do projeto.** O código-fonte completo
@@ -52,8 +50,7 @@ a logo e as cores dela, e um painel completo pra gerenciar tudo:
 4. O vendedor chega no horário sabendo quem é o cliente e qual carro ele quer ver.
 5. O dono acompanha agenda, clientes, estoque e métricas num painel só.
 
-**Modelo comercial:** 7 dias grátis, sem cartão. Depois **R$ 159/mês, sem
-fidelidade**, cobrado via Asaas (Pix, boleto ou cartão).
+**Modelo comercial:** a Ágile fica dentro da assinatura Web Wild — Comum R$ 59,90/mês, Explorer R$ 189,90/mês e Infinito R$ 599,00/mês, sem fidelidade.
 
 ---
 
@@ -67,7 +64,7 @@ fidelidade**, cobrado via Asaas (Pix, boleto ou cartão).
 O lojista entende em segundos: o cliente sai do Instagram, escolhe o carro
 e agenda a visita com horário marcado — sem sumir no WhatsApp, sem loja lotada.
 
-![Home da Ágile](prints/01-home.png)
+![Home da Ágile](prints/01-home.jpg)
 
 *Home: proposta, chamada para testar 7 dias grátis e o painel ao lado do celular do cliente.*
 
@@ -76,7 +73,7 @@ e agenda a visita com horário marcado — sem sumir no WhatsApp, sem loja lotad
 A seção que resume o produto: a loja acompanha agenda, leads e estoque no
 computador; o cliente marca a visita em segundos pelo link da bio.
 
-![Seção painel completo](prints/02-painel.png)
+![Seção painel completo](prints/02-painel.jpg)
 
 *Painel completo: agendamento confirmado, veículo, vendedor preparado e link curto da loja numa composição só.*
 
@@ -85,7 +82,7 @@ computador; o cliente marca a visita em segundos pelo link da bio.
 Marketplace multi-loja com busca e filtros (modelo, tipo, loja, preço, ano):
 o cliente compara, simula a parcela e já agenda com horário garantido.
 
-![Explorar veículos](prints/03-explorar.png)
+![Explorar veículos](prints/03-explorar.jpg)
 
 *Explorar: busca entre todas as lojas ativas da plataforma.*
 
@@ -94,7 +91,7 @@ o cliente compara, simula a parcela e já agenda com horário garantido.
 Cada loja tem sua página com nome, endereço e ações diretas: WhatsApp da
 loja, avaliação do usado na troca, link curto e compartilhamento.
 
-![Página da loja](prints/04-loja.png)
+![Página da loja](prints/04-loja.jpg)
 
 *Vitrine da loja: identidade própria, contato e avaliação do usado sem sair da página.*
 
@@ -103,16 +100,16 @@ loja, avaliação do usado na troca, link curto e compartilhamento.
 Foto grande, preço e simulação de parcela logo de cara, com os botões de
 agendar visita/test ride e chamar no WhatsApp.
 
-![Página do veículo](prints/05-veiculo.png)
+![Página do veículo](prints/05-veiculo.jpg)
 
 *Veículo: foto, preço, parcela simulada e agendamento direto com o vendedor.*
 
 ### 6. Assinar — cadastro em minutos, 7 dias grátis
 
 O lojista cria a conta sem cartão (inclusive com login Google), testa tudo
-por 7 dias e só depois assina: R$ 159/mês, sem fidelidade.
+por 7 dias e só depois assina, dentro da assinatura Web Wild (a partir de R$ 59,90/mês), sem fidelidade.
 
-![Página de assinatura](prints/06-assinar.png)
+![Página de assinatura](prints/06-assinar.jpg)
 
 *Assinar: trial sem cartão, pagamento via Asaas e cancelamento sem multa.*
 
@@ -121,7 +118,7 @@ por 7 dias e só depois assina: R$ 159/mês, sem fidelidade.
 Ao entrar, o dono vê a agenda de hoje, os atendimentos e o banner vivo do
 sistema, com navegação de app no celular e assistente integrado.
 
-![Dashboard da loja](prints/07-dashboard.png)
+![Dashboard da loja](prints/07-dashboard.jpg)
 
 *Dashboard: agenda do dia, atendimentos e atalhos — pensado como app, tema claro/escuro.*
 
@@ -130,7 +127,7 @@ sistema, com navegação de app no celular e assistente integrado.
 Quem já chamou a loja e o que ela tem pra vender, num lugar só: busca por
 cliente, WhatsApp ou veículo de interesse, com ficha e contato direto.
 
-![CRM profissional](prints/08-crm.png)
+![CRM profissional](prints/08-crm.jpg)
 
 *CRM: clientes derivados de agendamentos e avaliações reais, isolados por loja.*
 
